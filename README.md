@@ -58,8 +58,10 @@ I build business applications, APIs, and admin dashboards, with a focus on ERP w
 
 ## GitHub Stats
 
-![Elsayed's GitHub stats](https://github-readme-stats.vercel.app/api?username=elsayednegm13&show_icons=true&theme=default&hide=stars)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=elsayednegm13&layout=compact)
+- Repositories: 43
+- Followers: 2 • Following: 7
+- Private contributions: Included
+- Focus: Backend & ERP Systems
 
 ---
 
