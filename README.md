@@ -70,6 +70,7 @@ I build business applications, APIs, and admin dashboards, with a focus on ERP w
 - Email: elsayedmohamed963@gmail.com
 - X: [@ElsayedNegm13](https://twitter.com/ElsayedNegm13)
 - WhatsApp: https://wa.me/201013054967
+- Telegram: [@ElsayedNegm](https://t.me/ElsayedNegm)
 
 ---
 Full-Stack Developer | Backend & ERP Systems — Remote
