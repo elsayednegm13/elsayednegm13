@@ -67,6 +67,7 @@ I build business applications, APIs, and admin dashboards, with a focus on ERP w
 
 ## Let's Connect
 
+- Portfolio: https://elsayednegm.site
 - Email: elsayedmohamed963@gmail.com
 - X: [@ElsayedNegm13](https://twitter.com/ElsayedNegm13)
 - WhatsApp: https://wa.me/201013054967
