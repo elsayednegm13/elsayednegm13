@@ -1,10 +1,10 @@
 # Elsayed Mohamed Negm
 
-### Full-Stack Developer | Backend & ERP Systems
+### Full-Stack Developer · ERP · CRM · Websites · Admin Dashboards
 
 I build business applications, APIs, and admin dashboards, with a focus on ERP workflows, export operations, and trade documents.
 
-📍 Remote
+📍 Zagazig, Egypt
 💭 Building ERP Systems
 ✉️ elsayedmohamed963@gmail.com
 
@@ -74,4 +74,4 @@ I build business applications, APIs, and admin dashboards, with a focus on ERP w
 - Telegram: [@ElsayedNegm](https://t.me/ElsayedNegm)
 
 ---
-Full-Stack Developer | Backend & ERP Systems — Remote
+Full-Stack Developer · ERP · CRM · Websites · Admin Dashboards — Zagazig, Egypt
